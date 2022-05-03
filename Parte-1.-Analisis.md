@@ -8,4 +8,4 @@ Podemos apreciar en general que se divide en cinco (5) partes importantes LAN B�
 
 ## 1.1.2 Usuarios
 
-Los sección de usuarios se componen exclusivamente de equipos PCs o nodos terminales, conectadas a los switches de los LANs mediante cables de cobre. Los protocolos de DHCP afecta esta parte, agregándoles IPs dinámicas a cada PC que se conecte a las LANs, siendo 172.46.0.0/16 a LAN Bógota y 10.106.0.0/16 a LAN España
+Los sección de usuarios se componen exclusivamente de equipos PCs o nodos terminales, conectadas a los switches de los LANs mediante cables de cobre.
