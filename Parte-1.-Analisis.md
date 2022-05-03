@@ -12,11 +12,35 @@ Los sección de usuarios se componen exclusivamente de equipos PCs o nodos termi
 
 ## 1.1.3 LAN Bógota
 
-Esta es la primera red de área local que analizaremos. Esta se compone de tres (3) switches (SW1, SW2 y SW3) (Estos son parte de los nodos intermedios) conectados entre si con cables de cobre, los switches SW2 y SW3 se utilizan para conectar los equipos, el ultimo, el SW1 es para conectar los switches de equipo al router R1_BOG. También, la red utilizan los protocolos de DHCP para la asignación dinámica de IPs a los dispositivos conectados a ella y NAT para el envió de datos a la WAN, con la default gateway 172.46.0.0/16 y la mascara de subred 255.255.0.0.
+Esta es la primera red de área local que analizaremos. Esta se compone de tres (3) switches (SW1, SW2 y SW3) (Estos son parte de los nodos intermedios) conectados entre si con cables de cobre, los switches SW2 y SW3 se utilizan para conectar los equipos, el ultimo, el SW1 es para conectar los switches de equipo al router R1_BOG. También, la red utilizan los protocolos de DHCP para la asignación dinámica de IPs a los dispositivos conectados a ella y NAT para el envió de datos a la WAN, con la default gateway 172.46.0.0/16, la mascara de subred 255.255.0.0 y tienen tres (3) VLANs:
+
+* VLAN 50 - Usuarios Ingeniería.
+* VLAN 100 - Usuarios Tecnología.
+* VLAN 60 - Usuarios Gestión.
+
+Divididas en las subredes:
+
+* 172.46.0.0 - 172.46.3.0
+* 172.46.4.0 - 172.46.7.0
+* 172.46.8.0 - 172.46.11.0
+
+Respectivamente.
 
 ## 1.1.4 LAN ESPAÑA
 
-La segunda red de área local que se analizara. Las interfaces de red que tiene esta LAN son: dos (2) switches (SW4 y SW5) y un multilayer switch (MLSW) (Estos son parte de los nodos intermedios) conectados entre si con cables de cobre, en este caso el SW4 y SW5 son utilizados para la entrada a la red de los usuarios, además de que se conectan al MSLW. En adición, los protocolos que usa son el DHCP para las IPs dinámicas, el NAT para el envió de datos a otras redes, la default gateway de la LAN España es 10.106.0.0/16 y mascara de subred 255.255.0.0.
+La segunda red de área local que se analizara. Las interfaces de red que tiene esta LAN son: dos (2) switches (SW4 y SW5) y un multilayer switch (MLSW) (Estos son parte de los nodos intermedios) conectados entre si con cables de cobre, en este caso el SW4 y SW5 son utilizados para la entrada a la red de los usuarios, además de que se conectan al MSLW. En adición, los protocolos que usa son el DHCP para las IPs dinámicas, el NAT para el envió de datos a otras redes, la default gateway de la LAN España es 10.106.0.0/16, mascara de subred 255.255.0.0 y con tres (3) VLANs:
+
+* VLAN 25 - Usuarios Tesorería.
+* VLAN 75 - Usuarios Vicepresidencia.
+* VLAN 125 - Usuarios Gestión.
+
+Divididas en las subredes:
+
+* 10.106.0.0 - 10.106.
+* 10.106. - 10.106.
+* 10.106. - 10.106.
+
+Respectivamente.
 
 ## 1.1.5 WAN
 
