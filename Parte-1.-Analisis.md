@@ -1,4 +1,4 @@
-#1.1 Topología
+# 1.1 Topología
 
 En esta sección se analizara la topología de red dada por la empresa, primero dando un resumen general, sin detallar protocolos, medios de comunicación, interfaces, etc. Y segundo, un análisis por todas las partes de la topología, siendo lo más detallada posible.
 
