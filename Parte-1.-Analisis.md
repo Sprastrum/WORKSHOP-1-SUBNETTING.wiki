@@ -44,3 +44,7 @@ Respectivamente.
 
 ## 1.1.5 WAN
 
+
+## 1.1.6 Servidores
+
+La ultima sección de la topología, estos solo se componen de dos servidores HTTP_Server_BOG y HTTP_Server_Esp conectados por cable de cobre a los routers del WAN ISP_BOG y ISP_Esp respectivamente.
