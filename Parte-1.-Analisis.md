@@ -20,9 +20,9 @@ Esta es la primera red de área local que analizaremos. Esta se compone de tres 
 
 Divididas en las subredes:
 
-* 172.46.0.0 - 172.46.3.0
-* 172.46.4.0 - 172.46.7.0
-* 172.46.8.0 - 172.46.11.0
+* 172.46.0.0 - 172.46.3.255
+* 172.46.4.0 - 172.46.7.255
+* 172.46.8.0 - 172.46.11.255
 
 Respectivamente.
 
@@ -44,6 +44,7 @@ Respectivamente.
 
 ## 1.1.5 WAN
 
+La única red
 
 ## 1.1.6 Servidores
 
