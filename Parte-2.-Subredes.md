@@ -78,3 +78,38 @@ Cantidad de subredes: 2^7 = 128
 
 10.106.4.0    ------------------   10.106.5.255	VLAN 125 Ingenieria
 
+## WAN
+
+### Información:
+
+* IP para red empresarial: 192.90.216.0/24.
+* Mascara de subred: 255.255.255.0.
+
+![image](https://user-images.githubusercontent.com/78430563/167049036-7b8c1ae0-3722-46a1-80c1-c320edea2241.png)
+
+### Paso 1:
+
+* Decimal: 7 a Binario: 111.
+
+(3 bits) 2^3 = 8 – 2 hosts = 6 (por cada subred).
+
+* Como son 7 hosts los que se necesitan (nos falta 1 host para WAN) agregamos un bit.
+
+(4 bits) 2^4 = 16 – 2 hosts = 14 (por cada subred).
+
+### Paso 2:
+
+Nueva mascara de subred: 11111111.11111111.11111111.11110000 (255.255.255.240)
+
+Incremento: 16
+
+128 - 64 - 32 - `16` - 8 - 4 - 2 - 1   
+1 - 1 - 1 - `1` - 0 - 0 - 0 - 0
+
+### Paso 3:
+
+Cantidad de subredes: 2^4 = 16
+
+### Paso 4:
+
+192.90.216.0   ------------------    192.90.216.15	WAN
