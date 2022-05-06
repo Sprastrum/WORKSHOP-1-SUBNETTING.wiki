@@ -20,9 +20,9 @@ Esta es la primera red de área local que analizaremos. Esta se compone de tres 
 
 Divididas en las subredes:
 
-* 172.46.0.0 - 172.46.3.255
-* 172.46.4.0 - 172.46.7.255
-* 172.46.8.0 - 172.46.11.255
+* 172.46.0.0 - 172.46.3.255.
+* 172.46.4.0 - 172.46.7.255.
+* 172.46.8.0 - 172.46.11.255.
 
 Respectivamente.
 
@@ -36,15 +36,15 @@ La segunda red de área local que se analizara. Las interfaces de red que tiene 
 
 Divididas en las subredes:
 
-* 10.106.0.0 - 10.106.
-* 10.106. - 10.106.
-* 10.106. - 10.106.
+* 10.106.0.0 - 10.106.1.255.
+* 10.106.2.0 - 10.106.3.255.
+* 10.106.4.0 - 10.106.5.255.
 
 Respectivamente.
 
 ## 1.1.5 WAN
 
-La única red
+La única red de área amplía, esta se compone de seis (6) routers (R1_BOG, ISP_BOG, FL, NET, ISP_Esp y R2_Esp) (Estos son nodos intermedios), conectados entre si con cables coaxiales, en esta topología se conecta de modo en malla, siendo las conexiones entre R y ISP con sus respectivo lugar, a su vez los dos (2) ISP están enlazados a FL y NET, también estos FL y NET tienen una conexión entre ellos. Los protocolos usados en la WAN es el RIP para el enrutamiento de mensajes. Algunas otras características son su IP que es 191.90.216.0/24 y su mascara de su red 255.255.255.0.
 
 ## 1.1.6 Servidores
 
